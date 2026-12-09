@@ -333,6 +333,11 @@ window.applyProjectConfig = function () {
     document.querySelectorAll("[data-config-src]").forEach((el) => {
       const key = el.getAttribute("data-config-src");
       if (key && window.IMAGES[key]) {
+        // Keep the logo and hero carousel immediately available; defer below-the-fold imagery.
+        if (!el.classList.contains("nav-logo") && !el.classList.contains("hero-image")) {
+          el.loading = "lazy";
+          el.decoding = "async";
+        }
         el.src = window.IMAGES[key];
       }
     });
