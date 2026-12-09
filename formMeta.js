@@ -43,7 +43,7 @@ window.collectTrackingData = function () {
     utm_campaign:  window.getParam('utm_campaign'),
     utm_id:        window.getParam('utm_id'), // google campaign name
     ad_group_id:   window.getParam('ad_group_id') || window.getParam('asset_group_id'),
-    utm_content:   window.getParam('utm_content'),// yhi  addId h
+    utm_content:   window.getParam('utm_content'),// google ad name
     campaign_name: window.getParam('campaign_name'),
     ad_group_name: window.getParam('ad_group_name') || window.getParam('asset_group_name'),
     ad_name:       window.getParam('ad_name'),

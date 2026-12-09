@@ -181,10 +181,11 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
 .popup_menu ul li a:hover{color:#AF751C}
 .hero-container{position:relative;margin-top:0;height:auto;overflow:hidden;display:block}
 .hero-content{position:relative;z-index:10;width:540px;max-width:calc(100% - 64px);box-sizing:border-box;background:rgba(255,255,255,0.95);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:22px;border:1.5px solid rgba(175,117,28,0.28);box-shadow:none;overflow:hidden;text-align:center}
-.hero-glass-body{padding:22px 24px 18px}
-.hero-glass-pill{display:inline-block;padding:5px 18px;border-radius:9999px;background:linear-gradient(135deg,#FAF3E6 0%,#F3E4C8 100%);border:1.5px solid rgba(175,117,28,0.45);color:#8D5D14;font-family:var(--font-jost),Montserrat,sans-serif;font-size:12px;font-weight:700;letter-spacing:0.04em;text-transform:capitalize;margin-bottom:10px;box-shadow:none}
-.hero-title{font-family:var(--font-jost),Montserrat,sans-serif;font-size:clamp(24px,2.2vw,31px);font-weight:600;color:#333230;letter-spacing:-0.01em;line-height:1.15;margin:0 0 6px}
-.hero-subtitle{font-family:var(--font-sans),Open Sans,sans-serif;font-size:14px;font-weight:600;color:#4A4846;margin:0 0 16px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px}
+.hero-glass-body{position:relative;padding:20px 24px 16px}
+.hero-glass-title-row{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.hero-glass-pill{position:absolute;top:14px;right:16px;display:inline-block;padding:3px 12px;border-radius:8px;background:linear-gradient(135deg,#FAF3E6 0%,#F3E4C8 100%);border:1.5px solid rgba(175,117,28,0.45);color:#8D5D14;font-family:var(--font-jost),Montserrat,sans-serif;font-size:12px;font-weight:700;letter-spacing:0.04em;text-transform:capitalize;margin:0;box-shadow:none}
+.hero-title{font-family:var(--font-jost),Montserrat,sans-serif;font-size:clamp(24px,2.2vw,31px);font-weight:600;color:#333230;letter-spacing:-0.01em;line-height:1.15;margin:0}
+.hero-subtitle{font-family:var(--font-sans),Open Sans,sans-serif;font-size:14px;font-weight:600;color:#4A4846;margin:0 0 14px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px}
 .hero-chip-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;text-align:left}
 .hero-chip{background:#FAF8F6;border:1px solid rgba(175,117,28,0.22);border-radius:12px;padding:9px 12px;box-shadow:none;display:flex;align-items:center;gap:10px}
 .hero-chip-icon{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#FAF3E6 0%,#F3E4C8 100%);border:1px solid rgba(175,117,28,0.32);flex-shrink:0;color:#AF751C;display:flex;align-items:center;justify-content:center}
@@ -215,9 +216,9 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
 @media (max-width:767px){.desktop-img-wrapper{display:none!important}.mobile-img-wrapper{display:block!important}}
 @media (max-width:991px){.hero-container{margin-top:0!important}}
 @media (min-width:1024px){.hero-royal-card-wrap{display:none!important}.hero-container{width:100%;height:100vh;min-height:640px;max-height:1100px}.hero-slider-wrapper,.slide-layer{position:absolute;inset:0;width:100%;height:100%}.hero-image{width:100%;height:100%;object-fit:cover;object-position:center 80%}.hero-content{position:absolute;left:56px;top:54%;transform:translateY(-50%)}}
-@media (max-width:1023px){.hero-container{display:flex!important;flex-direction:column!important;height:auto!important;background:#FAF8F6!important;padding-top:0!important;padding-bottom:28px!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important}.hero-slider-wrapper{position:relative;width:100%!important;max-width:100%!important;height:auto;aspect-ratio:16/9}.slide-layer{position:absolute!important;inset:0!important;width:100%!important;height:100%!important}.hero-image{height:100%!important;width:100%!important;object-fit:cover!important;object-position:center!important}.hero-overlay,.hero-content{display:none!important}.hero-royal-card-wrap{display:block!important;position:relative;z-index:10;max-width:620px;margin:-48px auto 0;padding:0 16px;width:100%;box-sizing:border-box}.hero-royal-card{position:relative;background:#FFFFFF;border-radius:16px;padding:0;box-shadow:none;border:0}.hero-royal-inner{position:relative;background:linear-gradient(180deg,#FAF8F6 0%,#FFFFFF 50%,#FAF8F6 100%);border:1.5px solid rgba(175,117,28,0.45);border-radius:16px;padding:24px 16px 20px;text-align:center}.hero-royal-pill{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#FAF3E6 0%,#F3E4C8 100%);color:#8D5D14;font-family:var(--font-jost),Montserrat,sans-serif;font-size:12px;font-weight:700;letter-spacing:0.04em;text-transform:capitalize;padding:5px 18px;border-radius:9999px;border:1.5px solid rgba(175,117,28,0.45);box-shadow:none;white-space:nowrap}.hero-royal-title{font-family:var(--font-jost),Montserrat,sans-serif;font-size:24px;font-weight:600;color:#333230;letter-spacing:-0.01em;line-height:1.15;margin:6px 0 5px}.hero-royal-sub{font-family:var(--font-sans),Open Sans,sans-serif;font-size:14px;font-weight:600;color:#4A4846;margin:0 0 14px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px}.hero-royal-inner .hero-chip-grid{gap:8px;margin-bottom:14px}.hero-royal-inner .hero-chip{padding:8px 10px;border-radius:10px;gap:8px}.hero-royal-inner .hero-chip-icon{width:32px;height:32px}.hero-royal-inner .hero-chip-title{font-size:15px!important;line-height:1.35!important}.hero-royal-priority{position:relative;display:inline-block;padding:7px 22px;background:linear-gradient(180deg,#8C2229 0%,#6B161C 100%);border-top:1.5px solid #D4A34B;border-bottom:1.5px solid #D4A34B;color:#FFE49E;font-family:var(--font-jost),Montserrat,sans-serif;font-size:12px;font-weight:700;letter-spacing:0.02em;cursor:pointer;box-shadow:none;margin-bottom:14px;z-index:1}.hero-royal-priority::before,.hero-royal-priority::after{content:'';position:absolute;top:5px;border:14px solid #6B161C;z-index:-1}.hero-royal-priority::before{left:-20px;border-right-width:12px;border-left-color:transparent;filter:brightness(0.88)}.hero-royal-priority::after{right:-20px;border-left-width:12px;border-right-color:transparent;filter:brightness(0.88)}.hero-royal-price-wrap{margin-bottom:14px}.hero-royal-price{display:inline-flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:5px;padding:8px 20px;border-radius:9999px;background:linear-gradient(135deg,#FAF3E6 0%,#F3E4C8 100%);border:1.5px solid rgba(175,117,28,0.45);color:#333230;font-family:var(--font-jost),Montserrat,sans-serif;font-size:14.5px;font-weight:700;letter-spacing:0.02em;box-shadow:none}.hero-royal-price [data-config="PROJECT_PRICE"]{display:inline-block;font-size:20px;font-weight:800;color:#8D5D14;animation:heroPriceBadgeBlink 1.4s infinite}.hero-royal-cta{display:flex;flex-direction:row;gap:12px}.hero-royal-btn{flex:1;padding:13px 16px;border-radius:8px;background:linear-gradient(135deg,#AF751C 0%,#C48F3A 100%);color:#FFFFFF!important;border:1.5px solid #AF751C;font-family:var(--font-jost),Montserrat,sans-serif;font-size:14px;font-weight:800;letter-spacing:0.04em;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;text-decoration:none;box-shadow:none}.hero-royal-btn.call-link{background:#FFFFFF;color:#AF751C!important;border:1.5px solid #AF751C}.hero-royal-btn:not(.call-link):hover{background:#FFFFFF;color:#AF751C!important;border-color:#AF751C}.hero-royal-btn.call-link:hover{background:#AF751C;color:#FFFFFF!important}}
+@media (max-width:1023px){.hero-container{display:flex!important;flex-direction:column!important;height:auto!important;background:#FAF8F6!important;padding-top:0!important;padding-bottom:28px!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important}.hero-slider-wrapper{position:relative;width:100%!important;max-width:100%!important;height:auto;aspect-ratio:16/9}.slide-layer{position:absolute!important;inset:0!important;width:100%!important;height:100%!important}.hero-image{height:100%!important;width:100%!important;object-fit:cover!important;object-position:center!important}.hero-overlay,.hero-content{display:none!important}.hero-royal-card-wrap{display:block!important;position:relative;z-index:10;max-width:620px;margin:-48px auto 0;padding:0 16px;width:100%;box-sizing:border-box}.hero-royal-card{position:relative;background:#FFFFFF;border-radius:16px;padding:0;box-shadow:none;border:0}.hero-royal-inner{position:relative;background:linear-gradient(180deg,#FAF8F6 0%,#FFFFFF 50%,#FAF8F6 100%);border:1.5px solid rgba(175,117,28,0.45);border-radius:16px;padding:24px 16px 20px;text-align:center}.hero-royal-pill{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#FAF3E6 0%,#F3E4C8 100%);color:#8D5D14;font-family:var(--font-jost),Montserrat,sans-serif;font-size:12px;font-weight:700;letter-spacing:0.04em;text-transform:capitalize;padding:3px 12px;border-radius:8px;border:1.5px solid rgba(175,117,28,0.45);box-shadow:none;white-space:nowrap}.hero-royal-title{font-family:var(--font-jost),Montserrat,sans-serif;font-size:24px;font-weight:600;color:#333230;letter-spacing:-0.01em;line-height:1.15;margin:6px 0 5px}.hero-royal-sub{font-family:var(--font-sans),Open Sans,sans-serif;font-size:14px;font-weight:600;color:#4A4846;margin:0 0 14px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px}.hero-royal-inner .hero-chip-grid{gap:8px;margin-bottom:14px}.hero-royal-inner .hero-chip{padding:8px 10px;border-radius:10px;gap:8px}.hero-royal-inner .hero-chip-icon{width:32px;height:32px}.hero-royal-inner .hero-chip-title{font-size:15px!important;line-height:1.35!important}.hero-royal-priority{position:relative;display:inline-block;padding:7px 22px;background:linear-gradient(180deg,#8C2229 0%,#6B161C 100%);border-top:1.5px solid #D4A34B;border-bottom:1.5px solid #D4A34B;color:#FFE49E;font-family:var(--font-jost),Montserrat,sans-serif;font-size:12px;font-weight:700;letter-spacing:0.02em;cursor:pointer;box-shadow:none;margin-bottom:14px;z-index:1}.hero-royal-priority::before,.hero-royal-priority::after{content:'';position:absolute;top:5px;border:14px solid #6B161C;z-index:-1}.hero-royal-priority::before{left:-20px;border-right-width:12px;border-left-color:transparent;filter:brightness(0.88)}.hero-royal-priority::after{right:-20px;border-left-width:12px;border-right-color:transparent;filter:brightness(0.88)}.hero-royal-price-wrap{margin-bottom:14px}.hero-royal-price{display:inline-flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:5px;padding:8px 20px;border-radius:9999px;background:linear-gradient(135deg,#FAF3E6 0%,#F3E4C8 100%);border:1.5px solid rgba(175,117,28,0.45);color:#333230;font-family:var(--font-jost),Montserrat,sans-serif;font-size:14.5px;font-weight:700;letter-spacing:0.02em;box-shadow:none}.hero-royal-price [data-config="PROJECT_PRICE"]{display:inline-block;font-size:20px;font-weight:800;color:#8D5D14;animation:heroPriceBadgeBlink 1.4s infinite}.hero-royal-cta{display:flex;flex-direction:row;gap:12px}.hero-royal-btn{flex:1;padding:13px 16px;border-radius:8px;background:linear-gradient(135deg,#AF751C 0%,#C48F3A 100%);color:#FFFFFF!important;border:1.5px solid #AF751C;font-family:var(--font-jost),Montserrat,sans-serif;font-size:14px;font-weight:800;letter-spacing:0.04em;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;text-decoration:none;box-shadow:none}.hero-royal-btn.call-link{background:#FFFFFF;color:#AF751C!important;border:1.5px solid #AF751C}.hero-royal-btn:not(.call-link):hover{background:#FFFFFF;color:#AF751C!important;border-color:#AF751C}.hero-royal-btn.call-link:hover{background:#AF751C;color:#FFFFFF!important}}
 @media (max-width:991px){.hero-container{padding-top:68px!important}}
-@media (max-width:767px){.hero-slider-wrapper{aspect-ratio:4/3}.hero-royal-card-wrap{margin:-36px auto 0;padding:0 12px;max-width:100%}.hero-royal-inner{padding:26px 14px 20px}.hero-royal-pill{font-size:15px;top:-17px;padding:5px 20px}.hero-royal-title{font-size:22px}.hero-royal-sub{font-size:15px}.hero-royal-inner .hero-chip-grid{grid-template-columns:1fr!important;gap:8px}.hero-royal-inner .hero-chip{grid-column:auto!important}.hero-royal-inner .hero-chip-title{font-size:15px!important}.hero-royal-cta{flex-direction:column;gap:10px}.hero-royal-btn{width:100%;flex:none;font-size:15px}}
+@media (max-width:767px){.hero-slider-wrapper{aspect-ratio:4/3}.hero-royal-card-wrap{margin:-36px auto 0;padding:0 12px;max-width:100%}.hero-royal-inner{padding:26px 14px 20px}.hero-royal-pill{font-size:15px;top:-15px;padding:3px 13px}.hero-royal-title{font-size:26px}.hero-royal-sub{font-size:15px}.hero-royal-inner .hero-chip-grid{grid-template-columns:1fr!important;gap:8px}.hero-royal-inner .hero-chip{grid-column:auto!important}.hero-royal-inner .hero-chip-title{font-size:15px!important}.hero-royal-cta{flex-direction:column;gap:10px}.hero-royal-btn{width:100%;flex:none;font-size:15px}}
 @media (max-width:424px){.hero-royal-price{padding:7px 14px;font-size:13.5px;gap:5px}.hero-royal-price [data-config="PROJECT_PRICE"]{font-size:18px}}
 @media (max-width:374px){.hero-royal-price{flex-direction:column;align-items:center;gap:2px;border-radius:16px;padding:10px 28px;line-height:1.3}}
 #galleryMobileGrid [data-config^="GALLERY_"]{font-size:14px!important;font-weight:500!important;letter-spacing:0!important;color:rgba(255,255,255,.58)!important;opacity:.8!important}
@@ -369,9 +370,10 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
       <!-- Desktop / Tablet Frosted Glass 2-Col Chip Card -->
       <div class="hero-content">
         <div class="hero-glass-body">
-          <div class="hero-glass-pill" data-config="PROJECT_STATUS"></div>
-
-          <h1 class="hero-title" data-config="PROJECT_NAME"></h1>
+          <div class="hero-glass-title-row">
+            <h1 class="hero-title" data-config="PROJECT_NAME"></h1>
+            <span class="hero-glass-pill" data-config="PROJECT_STATUS"></span>
+          </div>
 
           <p class="hero-subtitle">
             <span style="display: inline-flex; align-items: center; gap: 4px;">
@@ -621,12 +623,12 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
         
         <!-- Section Header - Spanning across top -->
         <div class="mb-6 sm:mb-8" data-aos="fade-up" data-aos-duration="1000">
-          <h2 class="overview-title text-[23px] sm:text-[24px] md:text-[28px] font-semibold leading-tight capitalize tracking-wider text-gray-900" style="font-family: var(--font-jost), Montserrat, sans-serif; margin-bottom: 6px;">Welcome To <span data-config="PROJECT_NAME"></span></h2>
-          <!-- Decorative Line -->
-          <div class="flex items-center justify-start mt-1 mb-3">
-            <div class="w-16 h-[1px] bg-[#AF751C]"></div>
-            <div class="w-2 h-2 rounded-full bg-[#AF751C] mx-3"></div>
-            <div class="w-16 h-[1px] bg-[#AF751C]"></div>
+          <div class="inline-block">
+            <h2 class="overview-title text-[23px] sm:text-[24px] md:text-[27px] font-semibold leading-tight capitalize tracking-wider text-gray-900" style="font-family: var(--font-jost), Montserrat, sans-serif; margin-bottom: 6px;">Welcome To <span data-config="PROJECT_NAME"></span></h2>
+            <!-- Decorative Line -->
+            <div class="flex items-center justify-center mt-2 mb-3">
+              <span class="block w-44 h-[2px] rounded-full bg-gradient-to-r from-transparent via-[#AF751C] to-transparent"></span>
+            </div>
           </div>
           <h3 class="overview-sub text-[16px] sm:text-[18px] md:text-[22px] font-medium tracking-wide text-gray-600" style="font-family: var(--font-jost), Montserrat, sans-serif;" data-config="PROJECT_LOCATION"></h3>
         </div>
@@ -724,16 +726,14 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
         <!-- Section Header -->
         <div class="text-center mb-10 md:mb-12" data-aos="fade-up" data-aos-duration="1000">
           <h2
-            class="gallery-title text-[23px] sm:text-[24px] md:text-[28px] font-semibold leading-tight capitalize tracking-wider mx-auto text-gray-900"
+            class="gallery-title text-[23px] sm:text-[24px] md:text-[27px] font-semibold leading-tight capitalize tracking-wider mx-auto text-gray-900"
             style="font-family: var(--font-jost), Montserrat, sans-serif;"
           >
             Site Visuals
           </h2>
           <!-- Decorative Line -->
           <div class="flex items-center justify-center mt-4 mb-3">
-            <div class="w-16 h-[1.5px] bg-[#AF751C]"></div>
-            <div class="w-2.5 h-2.5 rounded-full bg-[#AF751C] mx-3"></div>
-            <div class="w-16 h-[1.5px] bg-[#AF751C]"></div>
+            <span class="block w-44 h-[2px] rounded-full bg-gradient-to-r from-transparent via-[#AF751C] to-transparent"></span>
           </div>
         </div>
 
@@ -928,16 +928,14 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
         <!-- Section Header -->
         <div class="text-center mb-10 md:mb-12" data-aos="fade-up" data-aos-duration="1000">
           <h2
-            class="amenities-title text-[23px] sm:text-[24px] md:text-[28px] font-semibold leading-tight capitalize tracking-wider mx-auto text-[#333230]"
+            class="amenities-title text-[23px] sm:text-[24px] md:text-[27px] font-semibold leading-tight capitalize tracking-wider mx-auto text-[#333230]"
             style="font-family: var(--font-jost), Montserrat, sans-serif;"
           >
             Modern Lifestyle Amenities
           </h2>
           <!-- Decorative Line -->
           <div class="flex items-center justify-center mt-4 mb-3">
-            <div class="w-16 h-[1.5px] bg-[#AF751C]/70"></div>
-            <div class="w-2.5 h-2.5 rounded-full bg-[#AF751C] mx-3 ring-4 ring-[#AF751C]/20"></div>
-            <div class="w-16 h-[1.5px] bg-[#AF751C]/70"></div>
+            <span class="block w-44 h-[2px] rounded-full bg-gradient-to-r from-transparent via-[#AF751C] to-transparent"></span>
           </div>
         </div>
 
@@ -1083,7 +1081,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
         <!-- Section Header -->
         <div class="relative text-center mb-14 md:mb-18" data-aos="fade-up" data-aos-duration="1000"> 
           <h2
-            class="pricing-title text-[23px] sm:text-[24px] md:text-[28px] font-semibold leading-tight capitalize tracking-wider text-gray-900"
+            class="pricing-title text-[23px] sm:text-[24px] md:text-[27px] font-semibold leading-tight capitalize tracking-wider text-gray-900"
             style="font-family: var(--font-jost), Montserrat, sans-serif;"
           >
             Configurations &amp; Pricing
@@ -1091,9 +1089,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
           
           <!-- Decorative Line -->
           <div class="flex items-center justify-center mt-4 mb-3">
-            <div class="w-16 h-[1px] bg-[#AF751C]"></div>
-            <div class="w-2 h-2 rounded-full bg-[#AF751C] mx-3"></div>
-            <div class="w-16 h-[1px] bg-[#AF751C]"></div>
+            <span class="block w-44 h-[2px] rounded-full bg-gradient-to-r from-transparent via-[#AF751C] to-transparent"></span>
           </div>
         </div>
 
@@ -1280,7 +1276,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
     >
       <div class="container-fluid max-w-[1300px] mx-auto relative z-10 py-2 px-4 sm:px-6 lg:px-8">
         <h2 
-          class="highlights-title text-[23px] sm:text-[24px] md:text-[28px] font-semibold leading-tight capitalize tracking-wider text-[#333230] text-center" 
+          class="highlights-title text-[23px] sm:text-[24px] md:text-[27px] font-semibold leading-tight capitalize tracking-wider text-[#333230] text-center" 
           data-aos="fade-up" 
           data-aos-duration="1000"
           style="font-family: var(--font-jost), Montserrat, sans-serif; margin-bottom: 10px;"
@@ -1289,9 +1285,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
         </h2>
         <!-- Decorative Line -->
         <div class="flex items-center justify-center mt-3 mb-8" data-aos="fade-up" data-aos-duration="1000">
-          <div class="w-16 h-[1px] bg-[#AF751C]"></div>
-          <div class="w-2 h-2 rounded-full bg-[#AF751C] mx-3"></div>
-          <div class="w-16 h-[1px] bg-[#AF751C]"></div>
+          <span class="block w-44 h-[2px] rounded-full bg-gradient-to-r from-transparent via-[#AF751C] to-transparent"></span>
         </div>
         
         <!-- 6 Highlights Cards -->
@@ -1300,13 +1294,9 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
           <div class="highlight-card p-6 sm:p-7 rounded-2xl bg-[#fdf2f8] border-none shadow-md transform transition-all duration-300 hover:-translate-y-2 hover:shadow-xl flex flex-col items-center text-center">
             <div class="icon-float mb-4 relative" style="animation: float 3s ease-in-out infinite;">
               <svg class="w-9 h-9 text-[#e11d48]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
-                <path d="M9 22v-4h6v4"></path>
-                <path d="M8 6h.01"></path><path d="M16 6h.01"></path>
-                <path d="M12 6h.01"></path><path d="M12 10h.01"></path>
-                <path d="M12 14h.01"></path><path d="M16 10h.01"></path>
-                <path d="M16 14h.01"></path><path d="M8 10h.01"></path>
-                <path d="M8 14h.01"></path>
+                <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+                <line x1="9" y1="3" x2="9" y2="18"></line>
+                <line x1="15" y1="6" x2="15" y2="21"></line>
               </svg>
             </div>
             <h3 class="text-[19px] sm:text-[20px] font-bold mb-2 text-gray-900" style="font-family: var(--font-jost), Montserrat, sans-serif;">
@@ -1320,10 +1310,13 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
           <div class="highlight-card p-6 sm:p-7 rounded-2xl bg-[#eef5fc] border-none shadow-md transform transition-all duration-300 hover:-translate-y-2 hover:shadow-xl flex flex-col items-center text-center">
             <div class="icon-float mb-4 relative" style="animation: float 3s ease-in-out infinite; animation-delay: 0.2s;">
               <svg class="w-9 h-9 text-[#2563eb]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path>
-                <circle cx="7" cy="17" r="2"></circle>
-                <path d="M9 17h6"></path>
-                <circle cx="17" cy="17" r="2"></circle>
+                <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
+                <path d="M9 22v-4h6v4"></path>
+                <path d="M8 6h.01"></path><path d="M16 6h.01"></path>
+                <path d="M12 6h.01"></path><path d="M12 10h.01"></path>
+                <path d="M12 14h.01"></path><path d="M16 10h.01"></path>
+                <path d="M16 14h.01"></path><path d="M8 10h.01"></path>
+                <path d="M8 14h.01"></path>
               </svg>
             </div>
             <h3 class="text-[19px] sm:text-[20px] font-bold mb-2 text-gray-900" style="font-family: var(--font-jost), Montserrat, sans-serif;">
@@ -1337,8 +1330,9 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
           <div class="highlight-card p-6 sm:p-7 rounded-2xl bg-[#eefcee] border-none shadow-md transform transition-all duration-300 hover:-translate-y-2 hover:shadow-xl flex flex-col items-center text-center">
             <div class="icon-float mb-4 relative" style="animation: float 3s ease-in-out infinite; animation-delay: 0.4s;">
               <svg class="w-9 h-9 text-[#16a34a]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
-                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 12 12 17 22 12"></polyline>
+                <polyline points="2 17 12 22 22 17"></polyline>
               </svg>
             </div>
             <h3 class="text-[19px] sm:text-[20px] font-bold mb-2 text-gray-900" style="font-family: var(--font-jost), Montserrat, sans-serif;">
@@ -1352,9 +1346,8 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
           <div class="highlight-card p-6 sm:p-7 rounded-2xl bg-[#fdf8ee] border-none shadow-md transform transition-all duration-300 hover:-translate-y-2 hover:shadow-xl flex flex-col items-center text-center">
             <div class="icon-float mb-4 relative" style="animation: float 3s ease-in-out infinite; animation-delay: 0.6s;">
               <svg class="w-9 h-9 text-[#d97706]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M17 14c.64-1.1 1-2.37 1-3.7A6 6 0 0 0 6 10.3c0 1.33.36 2.6 1 3.7"></path>
-                <path d="M12 12v10"></path>
-                <path d="M8 22h8"></path>
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="m9 12 2 2 4-4"></path>
               </svg>
             </div>
             <h3 class="text-[19px] sm:text-[20px] font-bold mb-2 text-gray-900" style="font-family: var(--font-jost), Montserrat, sans-serif;">
@@ -1368,9 +1361,10 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
           <div class="highlight-card p-6 sm:p-7 rounded-2xl bg-[#f5eefc] border-none shadow-md transform transition-all duration-300 hover:-translate-y-2 hover:shadow-xl flex flex-col items-center text-center">
             <div class="icon-float mb-4 relative" style="animation: float 3s ease-in-out infinite; animation-delay: 0.8s;">
               <svg class="w-9 h-9 text-[#9333ea]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
-                <line x1="9" y1="3" x2="9" y2="18"></line>
-                <line x1="15" y1="6" x2="15" y2="21"></line>
+                <path d="M3 20h18"></path>
+                <path d="M5 17a7 7 0 0 1 14 0"></path>
+                <path d="M12 10V7"></path>
+                <path d="M10 7h4"></path>
               </svg>
             </div>
             <h3 class="text-[19px] sm:text-[20px] font-bold mb-2 text-gray-900" style="font-family: var(--font-jost), Montserrat, sans-serif;">
@@ -1384,8 +1378,10 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
           <div class="highlight-card p-6 sm:p-7 rounded-2xl bg-[#f0fdfa] border-none shadow-md transform transition-all duration-300 hover:-translate-y-2 hover:shadow-xl flex flex-col items-center text-center">
             <div class="icon-float mb-4 relative" style="animation: float 3s ease-in-out infinite; animation-delay: 1s;">
               <svg class="w-9 h-9 text-[#0d9488]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="8" r="6"></circle>
-                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                <path d="M2 12h20"></path>
+                <path d="M2 16c2 0 3-1 4.5-1s2.5 1 4.5 1 3-1 4.5-1 2.5 1 4.5 1"></path>
+                <path d="M6 12V6a2 2 0 0 1 2-2h1"></path>
+                <path d="M14 12V6a2 2 0 0 1 2-2h1"></path>
               </svg>
             </div>
             <h3 class="text-[19px] sm:text-[20px] font-bold mb-2 text-gray-900" style="font-family: var(--font-jost), Montserrat, sans-serif;">
@@ -1419,16 +1415,14 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
         <!-- Section Header -->
         <div style="margin-bottom: 36px; text-align: center;" data-aos="fade-down" data-aos-duration="1000">
           <h2
-            class="location-title text-[23px] sm:text-[24px] md:text-[28px] font-semibold leading-tight capitalize tracking-wider text-[#333230] text-center"
+            class="location-title text-[23px] sm:text-[24px] md:text-[27px] font-semibold leading-tight capitalize tracking-wider text-[#333230] text-center"
             style="font-family: var(--font-jost), Montserrat, sans-serif; margin-bottom: 12px;"
           >
             Location &amp; Connectivity
           </h2>
           <!-- Decorative Line -->
           <div class="flex items-center justify-center mt-3 mb-2">
-            <div class="w-16 h-[1px] bg-[#AF751C]"></div>
-            <div class="w-2 h-2 rounded-full bg-[#AF751C] mx-3"></div>
-            <div class="w-16 h-[1px] bg-[#AF751C]"></div>
+            <span class="block w-44 h-[2px] rounded-full bg-gradient-to-r from-transparent via-[#AF751C] to-transparent"></span>
           </div>
         </div>
 
@@ -1569,16 +1563,14 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
         
         <div class="mb-12 text-center" data-aos="fade-up" data-aos-duration="1000">
           <h2
-            class="masterplan-title text-[23px] sm:text-[24px] md:text-[28px] font-semibold leading-tight capitalize tracking-wider text-gray-900 mb-4"
+            class="masterplan-title text-[23px] sm:text-[24px] md:text-[27px] font-semibold leading-tight capitalize tracking-wider text-gray-900 mb-4"
             style="font-family: var(--font-jost), Montserrat, sans-serif;"
           >
             Site &amp; Floor Plans
           </h2>
           <!-- Decorative Line -->
           <div class="flex items-center justify-center mt-2 mb-8">
-            <div class="w-16 h-[1px] bg-[#AF751C]"></div>
-            <div class="w-2 h-2 rounded-full bg-[#AF751C] mx-3"></div>
-            <div class="w-16 h-[1px] bg-[#AF751C]"></div>
+            <span class="block w-44 h-[2px] rounded-full bg-gradient-to-r from-transparent via-[#AF751C] to-transparent"></span>
           </div>
 
           <!-- Tabs -->
@@ -1643,13 +1635,19 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
                   />
                   <div class="absolute inset-0 flex items-center justify-center bg-white/20">
                     <span class="bg-[#AF751C] group-hover:bg-[#8D5D14] text-white border-2 border-white shadow-lg px-5 py-3 text-[13px] leading-snug font-semibold uppercase tracking-wider text-center transition-colors duration-300">
-                      Download<br/>Floor Plans
+                      Request<br/>Floor Plan
                     </span>
                   </div>
                 </a>
                 <div class="p-6 text-center border-t border-gray-100 bg-white">
-                  <h4 class="text-[17px] text-[#333230] font-semibold mb-1.5" style="font-family: var(--font-jost);" data-config="UNIT_1_TITLE"></h4>
-                  <p class="text-[13px] text-gray-600 font-medium m-0">Size : <span data-config="UNIT_1_SIZE"></span></p>
+                  <h4 class="text-[17px] text-[#333230] font-semibold mb-1.5 flex items-center justify-center gap-2" style="font-family: var(--font-jost);">
+                    <i class="fa-solid fa-bed text-[#AF751C] text-[15px]"></i>
+                    <span data-config="UNIT_1_TITLE"></span>
+                  </h4>
+                  <p class="text-[13px] text-gray-600 font-medium m-0 inline-flex items-center justify-center gap-1.5">
+                    <i class="fa-solid fa-ruler-combined text-[#AF751C] text-[12px]"></i>
+                    <span>Size : <span data-config="UNIT_1_SIZE"></span></span>
+                  </p>
                 </div>
               </div>
 
@@ -1664,13 +1662,19 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
                   />
                   <div class="absolute inset-0 flex items-center justify-center bg-white/20">
                     <span class="bg-[#AF751C] group-hover:bg-[#8D5D14] text-white border-2 border-white shadow-lg px-5 py-3 text-[13px] leading-snug font-semibold uppercase tracking-wider text-center transition-colors duration-300">
-                      Download<br/>Floor Plans
+                      Request<br/>Floor Plan
                     </span>
                   </div>
                 </a>
                 <div class="p-6 text-center border-t border-gray-100 bg-white">
-                  <h4 class="text-[17px] text-[#333230] font-semibold mb-1.5" style="font-family: var(--font-jost);" data-config="UNIT_2_TITLE"></h4>
-                  <p class="text-[13px] text-gray-600 font-medium m-0">Size : <span data-config="UNIT_2_SIZE"></span></p>
+                  <h4 class="text-[17px] text-[#333230] font-semibold mb-1.5 flex items-center justify-center gap-2" style="font-family: var(--font-jost);">
+                    <i class="fa-solid fa-bed text-[#AF751C] text-[15px]"></i>
+                    <span data-config="UNIT_2_TITLE"></span>
+                  </h4>
+                  <p class="text-[13px] text-gray-600 font-medium m-0 inline-flex items-center justify-center gap-1.5">
+                    <i class="fa-solid fa-ruler-combined text-[#AF751C] text-[12px]"></i>
+                    <span>Size : <span data-config="UNIT_2_SIZE"></span></span>
+                  </p>
                 </div>
               </div>
 
@@ -1695,13 +1699,11 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
         <!-- Centered Section Heading -->
         <div class="text-center mb-10 sm:mb-12" data-aos="fade-up" data-aos-duration="1000">
           <div class="inline-block px-8 py-3.5 rounded-2xl bg-black/50 backdrop-blur-md border border-white/15 shadow-[0_8px_28px_rgba(0,0,0,0.35)]">
-            <h2 class="text-[23px] sm:text-[24px] md:text-[28px] font-semibold leading-tight capitalize tracking-wider text-white" style="font-family: var(--font-jost), Montserrat, sans-serif;">
+            <h2 class="text-[23px] sm:text-[24px] md:text-[27px] font-semibold leading-tight capitalize tracking-wider text-white" style="font-family: var(--font-jost), Montserrat, sans-serif;">
               About Developer
             </h2>
             <div class="flex items-center justify-center mt-2.5">
-              <div class="w-16 h-[1px] bg-[#AF751C]"></div>
-              <div class="w-2 h-2 rounded-full bg-[#AF751C] mx-3"></div>
-              <div class="w-16 h-[1px] bg-[#AF751C]"></div>
+              <span class="block w-44 h-[2px] rounded-full bg-gradient-to-r from-transparent via-[#AF751C] to-transparent"></span>
             </div>
           </div>
         </div>
@@ -1718,9 +1720,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
             <h3 class="dev-title text-[19px] sm:text-[22px] md:text-[24px] font-semibold leading-tight capitalize tracking-wider text-white mb-3" style="font-family: var(--font-jost), Montserrat, sans-serif;" data-config="DEVELOPER_NAME"></h3>
             <!-- Decorative Line -->
             <div class="flex items-center justify-start mt-1 mb-5">
-              <div class="w-16 h-[1px] bg-[#AF751C]"></div>
-              <div class="w-2 h-2 rounded-full bg-[#AF751C] mx-3"></div>
-              <div class="w-16 h-[1px] bg-[#AF751C]"></div>
+              <span class="block w-44 h-[2px] rounded-full bg-gradient-to-r from-transparent via-[#AF751C] to-transparent"></span>
             </div>
             <p class="dev-desc text-[16px] text-white/95 font-normal leading-relaxed mb-4" style="font-family: var(--font-sans);">
               <span data-config="PROJECT_NAME"></span> is developed by Tata Housing, one of India's most trusted and reputed real estate developers. With decades of experience in residential and township projects, Tata Housing has built a strong legacy of quality, innovation, and timely delivery.
@@ -1871,7 +1871,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
       <div class="relative z-10">
         <div class="max-w-[860px] mx-auto px-2 sm:px-6 pt-14 pb-8 text-center">
           <h2 
-            class="footer-title text-[23px] sm:text-[24px] md:text-[28px] font-semibold leading-tight capitalize tracking-wide mb-2 text-white whitespace-nowrap sm:whitespace-normal" 
+            class="footer-title text-[23px] sm:text-[24px] md:text-[27px] font-semibold leading-tight capitalize tracking-wide mb-2 text-white whitespace-nowrap sm:whitespace-normal" 
             style="font-family: var(--font-jost);"
             data-aos="fade-in"
             data-config="PROJECT_NAME"
