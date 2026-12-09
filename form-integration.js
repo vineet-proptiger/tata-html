@@ -362,7 +362,7 @@ function RSLeadSubmit(form, event) {
     }
   }
 
-  /* ---------- PREPARE FORM PAYLOAD (Exact Next.js Replica) ---------- */
+  /* ---------- PREPARE FORM PAYLOAD ---------- */
   const pId = window.PROJECT_ID || '';
   const pName = window.PROJECT_NAME || '';
   const sName = window.SHEET_NAME || '';
